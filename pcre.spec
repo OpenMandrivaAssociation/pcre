@@ -51,10 +51,10 @@
 Summary:	Perl-compatible regular expression library
 Name:		pcre
 Version:	8.45
-Release:	4
+Release:	5
 License:	BSD-Style
 Group:		File tools
-Url:		https://www.pcre.org/
+Url:		https://github.com/PCRE2Project/pcre2
 Source0:	https://ftp.pcre.org/pub/pcre/%{name}-%{version}.tar.bz2
 Source1:	pcre.rpmlintrc
 Patch0:		pcre-0.6.5-fix-detect-into-kdelibs.patch
